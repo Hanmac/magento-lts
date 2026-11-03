@@ -28,11 +28,6 @@ $ignoreErrors[] = [
     'path' => __DIR__ . '/../app/code/core/Mage/Catalog/Model/Resource/Eav/Attribute.php',
 ];
 $ignoreErrors[] = [
-    'rawMessage' => 'Call to deprecated method loadParentProductIds() of class Mage_Catalog_Model_Product.',
-    'count' => 2,
-    'path' => __DIR__ . '/../app/code/core/Mage/CatalogIndex/Model/Observer.php',
-];
-$ignoreErrors[] = [
     'rawMessage' => 'Call to deprecated method updateCategoryIndex() of class Mage_CatalogSearch_Model_Fulltext:
 after 1.6.2.0',
     'count' => 1,
